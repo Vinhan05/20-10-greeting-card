@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chúc mừng 20/10</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌸 Chúc mừng ngày Phụ nữ Việt Nam 20/10! 🌸</h1>
+    <p>Chúc bạn một ngày thật ý nghĩa và hạnh phúc 💐</p>
+    <button id="openLetterBtn">📩 Xem thư chúc mừng</button>
+  </div>
+
+  <canvas id="flowerCanvas"></canvas>
+
+  <audio id="bgMusic" autoplay loop>
+    <source src="assets/music/theme1.mp3" type="audio/mp3" />
+  </audio>
+
+  <!-- Thư chúc mừng -->
+  <div id="letterModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2>🌸 Gửi lời chúc 20/10 🌸</h2>
+
+      <!-- Ảnh cá nhân -->
+      <img src="assets/img/avatar.jpg" alt="Ảnh người nhận" class="avatar-img" />
+
+      <p></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
